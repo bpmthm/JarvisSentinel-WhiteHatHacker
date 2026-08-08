@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# AI Models & Engines
+piper_tts/
+
+# Media & Temp Files
+*.mp3
+*.jpg
+*.swp
+
+# Security Keys & Database (JANGAN PERNAH DI-PUSH!)
+enigma.key
+jarvis_memory.json
+jarvis_agenda.json
+
+# Backup Files
+*copy.py
+
